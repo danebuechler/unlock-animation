@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.unlock-animation" path="/org/gnome/shell/extensions/unlock-animation/">
+    <key name="effect" type="s">
+      <choices><choice value="zoom"/><choice value="pop"/><choice value="rise"/><choice value="swing"/></choices>
+      <default>'zoom'</default>
+      <summary>Desktop animation played on unlock</summary>
+    </key>
+    <key name="curtain" type="s">
+      <choices><choice value="fade"/><choice value="slide"/><choice value="instant"/></choices>
+      <default>'fade'</default>
+      <summary>How the lock screen itself goes away</summary>
+    </key>
+    <key name="duration" type="i">
+      <range min="100" max="2000"/>
+      <default>550</default>
+      <summary>Animation time in milliseconds</summary>
+    </key>
+  </schema>
+</schemalist>

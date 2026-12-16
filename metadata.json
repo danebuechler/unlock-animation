@@ -1,0 +1,9 @@
+{
+  "uuid": "unlock-animation@danebuechler",
+  "name": "Unlock Animation",
+  "description": "Plays a custom animation on the desktop when you unlock the screen, by password or fingerprint.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "session-modes": ["user", "unlock-dialog"],
+  "settings-schema": "org.gnome.shell.extensions.unlock-animation",
+  "version": 1
+}
